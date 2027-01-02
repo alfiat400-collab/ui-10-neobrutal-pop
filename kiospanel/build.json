@@ -5,6 +5,6 @@
   "slug": "test-apk",
   "package": "id.alfiat.testapk",
   "bundle": "id.alfiat.testapk",
-  "versionCode": 2,
+  "versionCode": 3,
   "keySha256": "A1:AD:09:66:F9:22:1D:43:DC:3A:35:20:4F:99:C9:1B:98:7B:AF:04:8F:CB:D2:9D:E4:F1:95:6F:61:DE:7C:1B"
 }
