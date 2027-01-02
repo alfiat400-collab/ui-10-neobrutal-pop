@@ -5,6 +5,6 @@
   "slug": "tetris",
   "package": "com.tetrissync.app",
   "bundle": "com.tetrissync.app",
-  "versionCode": 6,
+  "versionCode": 7,
   "keySha256": "9C:36:DD:92:E9:F6:DA:B7:83:D9:9F:BE:FE:4A:50:63:9A:20:BC:44:37:BE:55:D8:57:D1:99:3F:D8:3A:D7:2A"
 }
