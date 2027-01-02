@@ -1,9 +1,0 @@
-{
-  "expo": {
-    "name": "Test APK",
-    "slug": "testapk",
-    "version": "1.0.0",
-    "orientation": "portrait",
-    "android": { "package": "id.alfiat.testapk", "versionCode": 1 }
-  }
-}
