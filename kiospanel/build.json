@@ -1,10 +1,10 @@
 {
   "platform": "android",
-  "kind": "expo",
-  "name": "Test APK",
-  "slug": "test-apk",
-  "package": "id.alfiat.testapk",
-  "bundle": "id.alfiat.testapk",
-  "versionCode": 5,
-  "keySha256": "A1:AD:09:66:F9:22:1D:43:DC:3A:35:20:4F:99:C9:1B:98:7B:AF:04:8F:CB:D2:9D:E4:F1:95:6F:61:DE:7C:1B"
+  "kind": "flutter",
+  "name": "Tetris",
+  "slug": "tetris",
+  "package": "com.tetrissync.app",
+  "bundle": "com.tetrissync.app",
+  "versionCode": 6,
+  "keySha256": "9C:36:DD:92:E9:F6:DA:B7:83:D9:9F:BE:FE:4A:50:63:9A:20:BC:44:37:BE:55:D8:57:D1:99:3F:D8:3A:D7:2A"
 }
